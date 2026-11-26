@@ -1,6 +1,6 @@
 # Olist E-Commerce Unit Economics, RFM Retention & Logistics Analytics
 
-**Live Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/https://public.tableau.com/app/profile/michael.ashia/viz/OlistE-CommerceAnalytics_17957324560180/OlistE-CommerceAnalytics)
+**Live Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/michael.ashia/viz/OlistE-CommerceAnalytics_17957324560180/OlistE-CommerceAnalytics)
 
 ## Executive Summary
 An end-to-end analytics engineering and business intelligence pipeline analyzing 99,441 e-commerce orders (112,650 line items) from the Brazilian Olist marketplace. Built using **Python**, **DuckDB SQL**, and **Tableau Public**, this project diagnoses customer churn, shipping cost margin drag, and fulfillment bottlenecks.
